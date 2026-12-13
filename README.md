@@ -1,5 +1,5 @@
 # 🥂 干杯 Ganbei
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cheers-4CAF50?style=for-the-badge&logoColor=white)](https://ganbei.davy.computer)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cheers-4CAF50?style=for-the-badge&logoColor=white)](https://johnldean.github.io/ganbei/)
 
 Paces a night out: log your drinks, watch the curve, know when the next round lands.
 
@@ -34,3 +34,9 @@ Code: MIT, see `LICENSE`. Fonts in `fonts/` are under the SIL Open Font License;
 Swipe sideways across the drink buttons to scroll a long timeline. Tap a glass or drop it on a past time, then choose ¼, ½, ¾ or Full. Tap a logged glass to change its portion. Each portion scales the alcohol in that serving. Future plans and the lock-screen +1 button still mean a full serving.
 
 Settings are saved in this browser on this site. In the menu, Export downloads a private JSON file containing your profile, calibration and preferences. Use Import on another installation, including during setup. Neither drinks nor history travel with this file. Changes after import stay local.
+
+## Working with the original site
+
+This fork deploys the live branch. Shared changes go on branches based on dragland/main so hosting changes stay here. Keep each night on a single installation.
+
+For the original release without import and export, run `sh tools/settings-bridge.sh > /tmp/ganbei-bridge.js`. Review the generated browser snippet. In the browser profile that holds your settings, open https://ganbei.davy.computer and finish setup or open a night. Run the snippet in DevTools Sources → Snippets. It temporarily adds Export settings and Import settings to the menu until reload. Use it immediately after loading the site. On Android Chrome, DevTools requires a connected computer. A desktop tab has its own data. The snippet uses only the local Ganbei database and file picker.
